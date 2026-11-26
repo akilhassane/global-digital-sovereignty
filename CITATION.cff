@@ -1,0 +1,21 @@
+﻿cff-version: 1.2.0
+message: "If you use these data or code, please cite the preprint."
+title: "Global Digital Sovereignty: where government domains are hosted"
+authors:
+  - family-names: Hassane
+    given-names: Akil
+    affiliation: "Independent researcher, Maputo, Mozambique"
+version: "1.0"
+date-released: 2026-11-26
+license: CC-BY-4.0
+repository-code: "https://github.com/akilhassane/global-digital-sovereignty"
+preferred-citation:
+  type: article
+  title: "Whose Computers Run Your Government? A Global Census of Where Government Domains Are Hosted"
+  authors:
+    - family-names: Hassane
+      given-names: Akil
+  year: 2026
+  doi: "10.5281/zenodo.24550610"
+  publisher:
+    name: Zenodo

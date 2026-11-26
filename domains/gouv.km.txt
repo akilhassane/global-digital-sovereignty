@@ -1,0 +1,7 @@
+acei.gouv.km
+archives.gouv.km
+finances.gouv.km
+interieur.gouv.km
+justice.gouv.km
+mineducomores.gouv.km
+sgg.gouv.km

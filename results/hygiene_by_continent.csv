@@ -1,0 +1,6 @@
+continent,n,ds,spf_present,spf_hardfail,spf_softfail,spf_neutral_or_pass,spf_multiple_or_no_all,dmarc_present,dmarc_reject,dmarc_quarantine,dmarc_none,dmarc_invalid,mta_sts,tls_rpt,caa,web_n,https_valid,https_invalid_cert,https_expired,https_name_mismatch,https_none,ds_pct,spf_pct,spf_hardfail_pct,dmarc_pct,dmarc_enforcing_pct,mta_sts_pct,tls_rpt_pct,caa_pct,https_valid_pct_of_web,https_invalid_cert_pct_of_web,https_none_pct_of_web
+Africa,6913,1058,5549,2466,2929,32,122,3569,652,1621,1288,8,48,53,144,6512,4731,1014,129,390,767,15.3,80.3,35.7,51.6,32.9,0.7,0.8,2.1,72.7,15.6,11.8
+America,27451,2836,21047,11813,8819,114,301,15509,4185,5040,6252,32,309,360,809,24413,21068,1179,67,757,2166,10.3,76.7,43.0,56.5,33.6,1.1,1.3,2.9,86.3,4.8,8.9
+Asia,18532,1887,12607,6378,5679,58,492,7890,2566,3176,2130,18,156,131,865,17479,12648,1517,64,428,3314,10.2,68.0,34.4,42.6,31.0,0.8,0.7,4.7,72.4,8.7,19.0
+Europe,6375,1037,4625,2743,1761,49,72,3479,1167,774,1536,2,166,210,468,5832,4686,321,25,169,825,16.3,72.5,43.0,54.6,30.4,2.6,3.3,7.3,80.3,5.5,14.1
+Oceania,896,266,753,602,140,4,7,698,464,135,97,2,229,266,140,817,702,29,2,19,86,29.7,84.0,67.2,77.9,66.9,25.6,29.7,15.6,85.9,3.5,10.5

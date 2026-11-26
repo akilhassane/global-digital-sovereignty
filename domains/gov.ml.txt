@@ -1,0 +1,4 @@
+apimali.gov.ml
+matcl.gov.ml
+matd.gov.ml
+sante.gov.ml

@@ -1,0 +1,7 @@
+service,hosting,n,ds,spf_present,spf_hardfail,spf_softfail,spf_neutral_or_pass,spf_multiple_or_no_all,dmarc_present,dmarc_reject,dmarc_quarantine,dmarc_none,dmarc_invalid,mta_sts,tls_rpt,caa,web_n,https_valid,https_invalid_cert,https_expired,https_name_mismatch,https_none,ds_pct,spf_pct,spf_hardfail_pct,dmarc_pct,dmarc_enforcing_pct,mta_sts_pct,tls_rpt_pct,caa_pct,https_valid_pct_of_web,https_invalid_cert_pct_of_web,https_none_pct_of_web
+web,domestic,31474,3614,23238,13793,8676,128,641,16327,4991,6334,4972,30,378,403,1351,31370,22915,2807,233,1263,5648,11.5,73.8,43.8,51.9,36.0,1.2,1.3,4.3,73.0,8.9,18.0
+web,mixed,431,378,411,104,303,0,4,376,230,139,7,0,0,0,93,431,358,62,1,42,11,87.7,95.4,24.1,87.2,85.6,0.0,0.0,21.6,83.1,14.4,2.6
+web,foreign,19384,1904,15219,6539,8306,101,273,10500,2563,2925,4985,27,404,466,789,19366,17359,1000,42,327,1007,9.8,78.5,33.7,54.2,28.3,2.1,2.4,4.1,89.6,5.2,5.2
+mail,domestic,25775,3258,24182,13101,10322,132,627,17112,4684,6909,5491,28,411,444,1051,23955,18912,2019,140,872,3024,12.6,93.8,50.8,66.4,45.0,1.6,1.7,4.1,78.9,8.4,12.6
+mail,mixed,402,30,357,197,136,2,22,227,53,87,86,1,7,7,21,387,259,40,2,10,88,7.5,88.8,49.0,56.5,34.8,1.7,1.7,5.2,66.9,10.3,22.7
+mail,foreign,14908,1259,14103,6738,6990,88,287,9041,1950,2564,4499,28,415,470,550,14341,12066,765,62,300,1510,8.4,94.6,45.2,60.6,30.3,2.8,3.2,3.7,84.1,5.3,10.5

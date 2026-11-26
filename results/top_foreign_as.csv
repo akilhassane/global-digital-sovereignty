@@ -1,0 +1,301 @@
+service,asn,as_name,foreign_gov_domains
+dns,13335,"CLOUDFLARENET - Cloudflare, Inc., US",9506
+web,13335,"CLOUDFLARENET - Cloudflare, Inc., US",5791
+mail,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",5568
+dns,16509,"AMAZON-02 - Amazon.com, Inc., US",2645
+mail,15169,"GOOGLE - Google LLC, US",2307
+dns,44273,"GODADDY-DNS - Host Europe GmbH, DE",1872
+web,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",1674
+web,16509,"AMAZON-02 - Amazon.com, Inc., US",1624
+dns,21342,"AKAMAI-ASN2 - Akamai International B.V., NL",1503
+dns,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",1470
+dns,24940,"HETZNER-AS - Hetzner Online GmbH, DE",852
+mail,24940,"HETZNER-AS - Hetzner Online GmbH, DE",641
+dns,12008,"VERCARA - Vercara, LLC, US",635
+web,47583,"AS-HOSTINGER - Hostinger Operations UAB, LT",618
+web,24940,"HETZNER-AS - Hetzner Online GmbH, DE",614
+web,54253,"ORCL-CHICAGO-PP - Oracle Corporation, US",577
+dns,16276,"OVH - OVH SAS, FR",558
+mail,16509,"AMAZON-02 - Amazon.com, Inc., US",509
+web,4765,"PACIFICINTERNET-AS-AP - Pacific Internet Pte Ltd, SG",485
+mail,4765,"PACIFICINTERNET-AS-AP - Pacific Internet Pte Ltd, SG",481
+mail,13335,"CLOUDFLARENET - Cloudflare, Inc., US",450
+dns,203391,"CLOUDNSNET - Cloud DNS Ltd, BG",434
+web,209626,"Enflow - Enflow B.V., NL",430
+web,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",382
+web,16276,"OVH - OVH SAS, FR",380
+web,19551,"INCAPSULA - Incapsula Inc, US",377
+mail,16276,"OVH - OVH SAS, FR",374
+web,31898,"ORACLE-BMC-31898 - Oracle Corporation, US",339
+dns,63949,"AKAMAI-LINODE-AP - Akamai Connected Cloud, SG",300
+web,58182,"wix_com - Wix.com Ltd., IL",288
+web,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",266
+dns,213230,"HETZNER-CLOUD2-AS - Hetzner Online GmbH, DE",249
+dns,31898,"ORACLE-BMC-31898 - Oracle Corporation, US",241
+mail,31898,"ORACLE-BMC-31898 - Oracle Corporation, US",225
+mail,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",223
+web,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",223
+dns,15169,"GOOGLE - Google LLC, US",219
+mail,14618,"AMAZON-AES - Amazon.com, Inc., US",217
+dns,8560,"IONOS-AS - IONOS SE, DE",215
+web,14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",206
+web,63949,"AKAMAI-LINODE-AP - Akamai Connected Cloud, SG",206
+web,51167,"CONTABO - Contabo GmbH, DE",200
+web,14618,"AMAZON-AES - Amazon.com, Inc., US",198
+dns,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",190
+web,36454,"WHG-DAL - WHG Hosting Services Ltd, GB",184
+dns,14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",183
+mail,2639,"ZOHO-AS - ZOHO, US",182
+web,34309,"LINK11 - Link11 GmbH, DE",178
+dns,20473,"AS-VULTR - The Constant Company, LLC, US",173
+mail,46606,"UNIFIEDLAYER-AS-1 - Unified Layer, US",172
+dns,51167,"CONTABO - Contabo GmbH, DE",167
+mail,22612,"NAMECHEAP-NET - Namecheap, Inc., US",167
+web,46606,"UNIFIEDLAYER-AS-1 - Unified Layer, US",163
+mail,19318,"IS-AS-1 - Interserver, Inc, US",162
+web,22612,"NAMECHEAP-NET - Namecheap, Inc., US",160
+web,19318,"IS-AS-1 - Interserver, Inc, US",154
+dns,15418,"IONOS-ANYCAST - Fasthosts Internet Limited, GB",152
+mail,36454,"WHG-DAL - WHG Hosting Services Ltd, GB",149
+web,17378,"AS17378 - TierPoint, LLC, US",148
+dns,23470,"RELIABLESITE - ReliableSite.Net LLC, US",143
+web,23352,"SERVERCENTRAL - DEFT.COM, US",141
+dns,23352,"SERVERCENTRAL - DEFT.COM, US",138
+dns,17378,"AS17378 - TierPoint, LLC, US",138
+dns,19318,"IS-AS-1 - Interserver, Inc, US",135
+web,30148,"SUCURI-SEC - Sucuri, US",132
+mail,51167,"CONTABO - Contabo GmbH, DE",131
+dns,16686,"EDNS - easyDNS Technologies, Inc., CA",131
+mail,17378,"AS17378 - TierPoint, LLC, US",129
+mail,23352,"SERVERCENTRAL - DEFT.COM, US",127
+web,15169,"GOOGLE - Google LLC, US",127
+dns,46606,"UNIFIEDLAYER-AS-1 - Unified Layer, US",125
+dns,56038,"RACKCORP-AP - RackCorp, AU",116
+dns,40021,"CONTABO-40021 - Contabo Inc., US",111
+mail,40021,"CONTABO-40021 - Contabo Inc., US",110
+web,211126,"WHG-MEX - WHG Hosting Services Ltd, GB",109
+web,8560,"IONOS-AS - IONOS SE, DE",108
+web,40021,"CONTABO-40021 - Contabo Inc., US",107
+dns,33182,"DIMENOC - HostDime.com, Inc., US",106
+web,33182,"DIMENOC - HostDime.com, Inc., US",101
+mail,327782,"Metro Fibre Networx (Pty) Ltd - Metro Fibre Networx (Pty) Ltd, ZA",100
+mail,211126,"WHG-MEX - WHG Hosting Services Ltd, GB",100
+mail,47583,"AS-HOSTINGER - Hostinger Operations UAB, LT",95
+dns,49063,"DTLN - Data Storage Center JSC, RU",95
+dns,10439,"CARINET - CariNet, Inc., US",92
+dns,59796,"STORMWALL-AS - StormWall s.r.o., SK",88
+web,35280,"F5 - F5 Networks SARL, FR",87
+dns,14618,"AMAZON-AES - Amazon.com, Inc., US",85
+mail,33182,"DIMENOC - HostDime.com, Inc., US",85
+mail,26042,"FIBERSTATE - FiberState, LLC, US",83
+web,398101,"GO-DADDY-COM-LLC - GoDaddy.com, LLC, US",81
+dns,29802,"HVC-AS - HIVELOCITY, Inc., US",81
+dns,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",77
+dns,32613,"IWEB-AS - Leaseweb Canada Inc., CA",77
+mail,29802,"HVC-AS - HIVELOCITY, Inc., US",75
+dns,134963,"ASEPL-AS-AP - Alibaba Cloud (Singapore) Private Limited, SG",75
+mail,52129,"PROOFPOINT-ASN-EU - Proofpoint, Inc., US",74
+dns,43350,"NFORCE - NForce Entertainment B.V., NL",73
+web,54113,"FASTLY - Fastly, Inc., US",69
+mail,8560,"IONOS-AS - IONOS SE, DE",69
+web,197540,"netcup-AS - netcup GmbH, DE",69
+mail,197540,"netcup-AS - netcup GmbH, DE",67
+dns,1120,"ACOnet_Services - ACONET, EU",66
+dns,135161,"GMO-Z-COM-TH - GMO-Z com NetDesign Holdings Co., Ltd., JP",63
+mail,63410,"PRIVATESYSTEMS - PrivateSystems Networks, US",63
+dns,131392,"RUNSYSTEM-AS-VN - GMO-Z.com Runsystem Joint Stock Company, VN",62
+dns,136907,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",62
+mail,63949,"AKAMAI-LINODE-AP - Akamai Connected Cloud, SG",61
+mail,32244,"LIQUIDWEB - Liquid Web, L.L.C, US",60
+mail,9304,"HUTCHISON-AS-AP - HGC Global Communications Limited, HK",60
+dns,197540,"netcup-AS - netcup GmbH, DE",60
+dns,32491,"TUCOWS-3 - Tucows.com Co., CA",59
+dns,16552,"DIGICERT - Tiggee LLC, US",59
+mail,216180,"WHG-AUS - WHG Hosting Services Ltd, GB",59
+web,216180,"WHG-AUS - WHG Hosting Services Ltd, GB",59
+dns,135354,"NBPAP-AS-AP - NAVER BUSINESS PLATFORM ASIA PACIFIC PTE. LTD., SG",58
+web,40034,"CONFLUENCE-NETWORK-INC - Confluence Networks Inc, VG",58
+web,14670,"WHG-USE1 - WHG Hosting Services Ltd, GB",57
+web,55293,"A2HOSTING - A2 Hosting, Inc., US",56
+web,209341,"WHG-FRA - WHG Hosting Services Ltd, GB",56
+mail,40934,"FORTINET - Fortinet Inc., US",54
+dns,15348,"TUCOWS - Tucows.com Co., CA",54
+dns,205787,"Publicloud - Public Cloud Ltd., BG",54
+web,397273,"RENDER - Render, US",54
+dns,12816,"MWN-AS - Leibniz-Rechenzentrum, DE",54
+dns,22611,"INMOTION - InMotion Hosting, Inc., US",52
+web,48254,"TWENTYI - 20i Limited, GB",52
+web,21499,"GODADDY-SXB - Host Europe GmbH, DE",52
+web,213230,"HETZNER-CLOUD2-AS - Hetzner Online GmbH, DE",51
+mail,20473,"AS-VULTR - The Constant Company, LLC, US",51
+web,32475,"SINGLEHOP-LLC - Internap Holding LLC, US",50
+web,52148,"ENIXLTD - Enix Ltd, GB",50
+web,29802,"HVC-AS - HIVELOCITY, Inc., US",49
+web,26042,"FIBERSTATE - FiberState, LLC, US",49
+dns,14555,"LIQUIDNETLTD1 - LiquidNet US LLC, US",48
+mail,25394,"MK-NETZDIENSTE-AS - MK Netzdienste Verwaltungs GmbH trading as MK Netzdienste GmbH & Co. KG, DE",48
+mail,24679,"SSERV-AS - kyberio GmbH, DE",48
+web,136907,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",48
+mail,14670,"WHG-USE1 - WHG Hosting Services Ltd, GB",48
+mail,209341,"WHG-FRA - WHG Hosting Services Ltd, GB",48
+mail,14555,"LIQUIDNETLTD1 - LiquidNet US LLC, US",47
+dns,22612,"NAMECHEAP-NET - Namecheap, Inc., US",47
+web,20473,"AS-VULTR - The Constant Company, LLC, US",47
+web,134963,"ASEPL-AS-AP - Alibaba Cloud (Singapore) Private Limited, SG",47
+mail,55293,"A2HOSTING - A2 Hosting, Inc., US",46
+mail,48254,"TWENTYI - 20i Limited, GB",46
+dns,62597,"NSONE - NSONE Inc, US",46
+dns,37474,"ISPA SA - ISPA SA, ZA",46
+web,198949,"Radware - Radware Ltd, IL",45
+dns,32244,"LIQUIDWEB - Liquid Web, L.L.C, US",45
+web,63410,"PRIVATESYSTEMS - PrivateSystems Networks, US",45
+dns,12876,"AS12876 - Scaleway SAS, FR",45
+dns,54641,"IMH-IAD - InMotion Hosting, Inc., US",44
+dns,38532,"EXABYTES-AS-AP - Exabytes Network (Singapore) Pte. Ltd., SG",44
+web,204800,"WHG-SGP - WHG Hosting Services Ltd, GB",44
+dns,19551,"INCAPSULA - Incapsula Inc, US",44
+web,14555,"LIQUIDNETLTD1 - LiquidNet US LLC, US",43
+web,32244,"LIQUIDWEB - Liquid Web, L.L.C, US",43
+web,209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",43
+mail,22843,"PROOFPOINT-ASN-US-EAST - Proofpoint, Inc., US",43
+dns,36351,"SOFTLAYER - IBM Cloud, US",42
+mail,14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",42
+mail,32613,"IWEB-AS - Leaseweb Canada Inc., CA",42
+mail,398101,"GO-DADDY-COM-LLC - GoDaddy.com, LLC, US",41
+mail,32475,"SINGLEHOP-LLC - Internap Holding LLC, US",41
+dns,328365,"Edge connect (pty) Ltd - Edge connect (pty) Ltd, ZA",41
+web,32613,"IWEB-AS - Leaseweb Canada Inc., CA",40
+mail,52148,"ENIXLTD - Enix Ltd, GB",40
+dns,199741,"TRANSITX-BYOIP-Customers - TransitX Ltd, GB",39
+web,135161,"GMO-Z-COM-TH - GMO-Z com NetDesign Holdings Co., Ltd., JP",39
+dns,6939,"HURRICANE - Hurricane Electric LLC, US",36
+web,22611,"INMOTION - InMotion Hosting, Inc., US",36
+dns,63410,"PRIVATESYSTEMS - PrivateSystems Networks, US",36
+dns,47583,"AS-HOSTINGER - Hostinger Operations UAB, LT",35
+dns,32475,"SINGLEHOP-LLC - Internap Holding LLC, US",35
+mail,21499,"GODADDY-SXB - Host Europe GmbH, DE",35
+dns,30475,"WEHOSTWEBSITES-COM - Handy Networks, LLC, US",35
+dns,62563,"AS-GLOBALTELEHOST - GLOBALTELEHOST Corp., CA",35
+mail,22611,"INMOTION - InMotion Hosting, Inc., US",34
+mail,26211,"PROOFPOINT-ASN-US-WEST - Proofpoint, Inc., US",33
+dns,36352,"AS-COLOCROSSING - HostPapa, US",33
+web,51713,"WHG-LON - WHG Hosting Services Ltd, GB",33
+dns,15395,"RACKSPACE-LON - Rackspace Ltd., GB",33
+mail,43054,"NABL-AS - N-able Acquisition Company B.V., NL",32
+dns,29550,"SIMPLYTRANSIT - Team Blue Carrier Limited, GB",32
+dns,53356,"FREE RANGE CLOUD - Free Range Cloud Hosting Inc., CA",32
+mail,204800,"WHG-SGP - WHG Hosting Services Ltd, GB",31
+web,135354,"NBPAP-AS-AP - NAVER BUSINESS PLATFORM ASIA PACIFIC PTE. LTD., SG",31
+mail,205111,"ZOHO-EU - ZOHO Corporation B.V, NL",31
+web,23470,"RELIABLESITE - ReliableSite.Net LLC, US",30
+mail,13238,"YANDEX - YANDEX LLC, RU",30
+dns,29066,"VELIANET-AS - velia.net Internetdienste GmbH, DE",30
+dns,46844,"SHARKTECH - Sharktech, US",30
+web,8739,"ICDSoft - ICDSoft Ltd., BG",29
+mail,23470,"RELIABLESITE - ReliableSite.Net LLC, US",29
+mail,11878,"TZULO - tzulo, inc., US",29
+dns,32181,"ASN-GIGENET - GigeNET, US",28
+web,30844,"LIQUID-AS - Liquid Telecommunications Ltd, GB",28
+web,26496,"AS-26496-GO-DADDY-COM-LLC - GoDaddy.com, LLC, US",28
+web,16686,"EDNS - easyDNS Technologies, Inc., CA",28
+dns,12337,"NORIS-NETWORK - noris network AG, DE",27
+dns,202053,"UPCLOUD - UpCloud Ltd, FI",27
+mail,136792,"MIMECAST-AS-AP - Mimecast Australia Pty Ltd, AU",27
+dns,59253,"LEASEWEB-APAC-SIN-11 - LEASEWEB SINGAPORE PTE. LTD., SG",26
+web,26347,"DREAMHOST-AS - New Dream Network, LLC, US",26
+web,34762,"COMBELL-AS - Combell NV, BE",26
+web,55532,"SQUIZ-AS-AP - Squiz Pty Ltd, AU",26
+mail,13354,"ZC38-AS1 - zColo, US",25
+dns,329184,"Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",25
+web,329184,"Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",25
+web,62563,"AS-GLOBALTELEHOST - GLOBALTELEHOST Corp., CA",25
+mail,13767,"DATABANK-DFW - DataBank Holdings, Ltd., US",24
+dns,26666,"INTERSERVER-LAX - Interserver, Inc, US",24
+mail,30238,"AS-IRONP-VEGA - Cisco Systems Ironport Division, US",24
+dns,53755,"IOFLOOD - Input Output Flood LLC, US",24
+dns,34762,"COMBELL-AS - Combell NV, BE",24
+web,25773,"RADWARE-CLOUD-SERVICES - RADWARE INC., US",23
+dns,8739,"ICDSoft - ICDSoft Ltd., BG",23
+mail,19994,"RACKSPACE - Rackspace Hosting, US",23
+web,54641,"IMH-IAD - InMotion Hosting, Inc., US",23
+mail,135161,"GMO-Z-COM-TH - GMO-Z com NetDesign Holdings Co., Ltd., JP",23
+dns,33333,"OBJX - objx.net, LLC, US",23
+dns,30083,"AS-30083-US-VELIA-NET - velia.net, DE",23
+mail,44444,"Forcepoint-Cloud-AS - Forcepoint UK Limited, GB",22
+mail,51713,"WHG-LON - WHG Hosting Services Ltd, GB",22
+mail,20454,"SSASN2 - SECURED SERVERS LLC, US",22
+web,3549,"LVLT-3549 - Level 3 Parent, LLC, US",22
+web,2635,"AUTOMATTIC - Automattic, Inc, US",21
+web,13911,"TERA-BYTE - Tera-byte Dot Com Inc., CA",21
+dns,397423,"TIER-NET - Tier.Net Technologies LLC, US",21
+web,14754,"AS14754 - TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA, GT",21
+mail,198949,"Radware - Radware Ltd, IL",21
+dns,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",21
+web,40092,"ONIAAS - HostPapa, US",20
+mail,30447,"INFB2-AS - Internet Names For Business Inc., CA",20
+mail,46475,"LIMESTONENETWORKS - Limestone Networks, Inc., US",20
+dns,40034,"CONFLUENCE-NETWORK-INC - Confluence Networks Inc, VG",20
+dns,46015,"EXABYTES-AS-AP - Exa Bytes Network Sdn.Bhd., MY",19
+dns,7489,"HOSTUS-GLOBAL-AS - HostUS, HK",19
+dns,28753,"LEASEWEB-DE-FRA-10 - Leaseweb Deutschland GmbH, DE",19
+web,20454,"SSASN2 - SECURED SERVERS LLC, US",19
+web,53755,"IOFLOOD - Input Output Flood LLC, US",19
+web,18747,"IFX18747 - IFX Corporation, US",19
+mail,40092,"ONIAAS - HostPapa, US",19
+mail,14754,"AS14754 - TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA, GT",19
+web,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",19
+mail,62563,"AS-GLOBALTELEHOST - GLOBALTELEHOST Corp., CA",19
+dns,49282,"FICOLO - Glesys Sweden AB, SE",18
+dns,8648,"ONE-NETWORK - dogado GmbH, DE",18
+web,205544,"LEASEWEB-UK-LON-11 - Leaseweb UK Limited, GB",18
+dns,55293,"A2HOSTING - A2 Hosting, Inc., US",18
+mail,6939,"HURRICANE - Hurricane Electric LLC, US",18
+dns,53667,"PONYNET - FranTech Solutions, US",18
+web,46475,"LIMESTONENETWORKS - Limestone Networks, Inc., US",18
+web,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",18
+dns,30447,"INFB2-AS - Internet Names For Business Inc., CA",18
+dns,14116,"INFB-AS - Internet Names For Business Inc., CA",18
+web,54994,"ML-1432-54994 - Meteverse Limited., CA",18
+dns,14670,"WHG-USE1 - WHG Hosting Services Ltd, GB",17
+web,11042,"NTHL - NETWORK TRANSIT HOLDINGS LLC, US",17
+mail,329184,"Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",17
+mail,397423,"TIER-NET - Tier.Net Technologies LLC, US",17
+web,397423,"TIER-NET - Tier.Net Technologies LLC, US",17
+dns,35661,"VIRTUASYS-EU - VIRTUA SYSTEMS SAS, FR",17
+dns,394380,"LEASEWEB-USA-DAL - Leaseweb USA, Inc., US",17
+dns,11042,"NTHL - NETWORK TRANSIT HOLDINGS LLC, US",17
+mail,27357,"RACKSPACE - Rackspace Hosting, US",17
+mail,16686,"EDNS - easyDNS Technologies, Inc., CA",17
+dns,46475,"LIMESTONENETWORKS - Limestone Networks, Inc., US",16
+dns,55990,"HWCSNET - Huawei Cloud Service data center, CN",16
+web,26832,"RICAWEBSERVICES - Rica Web Services, CA",16
+mail,34762,"COMBELL-AS - Combell NV, BE",16
+web,205787,"Publicloud - Public Cloud Ltd., BG",16
+dns,1921,"RCODEZERO-ANYCAST-SEC1-TLD - ipcom GmbH, AT",16
+web,28753,"LEASEWEB-DE-FRA-10 - Leaseweb Deutschland GmbH, DE",15
+mail,202053,"UPCLOUD - UpCloud Ltd, FI",15
+mail,136907,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",15
+web,6939,"HURRICANE - Hurricane Electric LLC, US",15
+dns,30633,"LEASEWEB-USA-WDC - Leaseweb USA, Inc., US",15
+dns,27823,"AS27823 - Dattatec.com, AR",15
+web,27823,"AS27823 - Dattatec.com, AR",15
+dns,26832,"RICAWEBSERVICES - Rica Web Services, CA",15
+mail,26832,"RICAWEBSERVICES - Rica Web Services, CA",15
+mail,394380,"LEASEWEB-USA-DAL - Leaseweb USA, Inc., US",15
+web,394380,"LEASEWEB-USA-DAL - Leaseweb USA, Inc., US",15
+mail,135377,"UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK",15
+dns,39729,"REGISTER-AS - REGISTER S.P.A., IT",15
+dns,25393,"MIROHOST - Internet Invest, Ltd., US",15
+dns,20454,"SSASN2 - SECURED SERVERS LLC, US",14
+mail,27823,"AS27823 - Dattatec.com, AR",14
+dns,32097,"WII - WholeSale Internet, Inc., US",14
+dns,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",14
+web,3356,"LEVEL3 - Level 3 Parent, LLC, US",14
+mail,29909,"METROOPTIC - Metro Optic, CA",14
+mail,54641,"IMH-IAD - InMotion Hosting, Inc., US",13
+mail,53755,"IOFLOOD - Input Output Flood LLC, US",13
+mail,28753,"LEASEWEB-DE-FRA-10 - Leaseweb Deutschland GmbH, DE",13
+web,48851,"radware - Radware Ltd, IL",13
+web,36351,"SOFTLAYER - IBM Cloud, US",13
+mail,11042,"NTHL - NETWORK TRANSIT HOLDINGS LLC, US",13
+mail,53667,"PONYNET - FranTech Solutions, US",13

@@ -1,0 +1,1376 @@
+{
+ "domains_resolving": 60170,
+ "states_vs_territories": {
+  "state_dns": {
+   "foreign": 19660,
+   "n": 53013,
+   "mixed": 3105,
+   "domestic": 30248,
+   "foreign_or_mixed_pct": 42.9
+  },
+  "state_mail": {
+   "foreign": 14849,
+   "n": 40746,
+   "domestic": 25495,
+   "mixed": 402,
+   "foreign_or_mixed_pct": 37.4
+  },
+  "state_web": {
+   "foreign": 19204,
+   "n": 50509,
+   "domestic": 31251,
+   "mixed": 54,
+   "foreign_or_mixed_pct": 38.1
+  },
+  "territory_dns": {
+   "foreign": 662,
+   "n": 756,
+   "domestic": 84,
+   "mixed": 10,
+   "foreign_or_mixed_pct": 88.9
+  },
+  "territory_mail": {
+   "foreign": 59,
+   "n": 339,
+   "domestic": 280,
+   "foreign_or_mixed_pct": 17.4
+  },
+  "territory_web": {
+   "foreign": 180,
+   "n": 782,
+   "domestic": 225,
+   "mixed": 377,
+   "foreign_or_mixed_pct": 71.2
+  }
+ },
+ "non_us_domains_using_us_registered_as": {
+  "dns": {
+   "n": 40114,
+   "count": 16654,
+   "pct": 41.5
+  },
+  "mail": {
+   "n": 31116,
+   "count": 11777,
+   "pct": 37.8
+  },
+  "web": {
+   "n": 40004,
+   "count": 13580,
+   "pct": 33.9
+  }
+ },
+ "providers": {
+  "global": {
+   "dns": {
+    "n": 53769,
+    "Cloudflare": [
+     14895,
+     27.7
+    ],
+    "AWS": [
+     4590,
+     8.5
+    ],
+    "any_hyperscaler": [
+     7025,
+     13.1
+    ],
+    "Microsoft": [
+     2224,
+     4.1
+    ],
+    "Google": [
+     708,
+     1.3
+    ]
+   },
+   "mail": {
+    "n": 41085,
+    "Microsoft": [
+     10756,
+     26.2
+    ],
+    "any_hyperscaler": [
+     16213,
+     39.5
+    ],
+    "Google": [
+     3717,
+     9.0
+    ],
+    "Cloudflare": [
+     534,
+     1.3
+    ],
+    "AWS": [
+     1844,
+     4.5
+    ]
+   },
+   "web": {
+    "n": 51291,
+    "Cloudflare": [
+     8404,
+     16.4
+    ],
+    "AWS": [
+     4192,
+     8.2
+    ],
+    "any_hyperscaler": [
+     7093,
+     13.8
+    ],
+    "Google": [
+     671,
+     1.3
+    ],
+    "Microsoft": [
+     2230,
+     4.3
+    ]
+   }
+  },
+  "GB": {
+   "dns": {
+    "n": 351,
+    "AWS": [
+     77,
+     21.9
+    ],
+    "any_hyperscaler": [
+     121,
+     34.5
+    ],
+    "Cloudflare": [
+     53,
+     15.1
+    ],
+    "Microsoft": [
+     23,
+     6.6
+    ],
+    "Google": [
+     21,
+     6.0
+    ]
+   },
+   "mail": {
+    "n": 317,
+    "AWS": [
+     23,
+     7.3
+    ],
+    "any_hyperscaler": [
+     219,
+     69.1
+    ],
+    "Google": [
+     12,
+     3.8
+    ],
+    "Microsoft": [
+     185,
+     58.4
+    ]
+   },
+   "web": {
+    "n": 330,
+    "Microsoft": [
+     23,
+     7.0
+    ],
+    "any_hyperscaler": [
+     135,
+     40.9
+    ],
+    "AWS": [
+     110,
+     33.3
+    ],
+    "Cloudflare": [
+     47,
+     14.2
+    ],
+    "Google": [
+     2,
+     0.6
+    ]
+   }
+  },
+  "PH": {
+   "dns": {
+    "n": 709,
+    "Cloudflare": [
+     218,
+     30.7
+    ],
+    "AWS": [
+     329,
+     46.4
+    ],
+    "Microsoft": [
+     299,
+     42.2
+    ],
+    "any_hyperscaler": [
+     341,
+     48.1
+    ],
+    "Google": [
+     8,
+     1.1
+    ]
+   },
+   "mail": {
+    "n": 520,
+    "Google": [
+     273,
+     52.5
+    ],
+    "any_hyperscaler": [
+     343,
+     66.0
+    ],
+    "Microsoft": [
+     67,
+     12.9
+    ],
+    "Cloudflare": [
+     44,
+     8.5
+    ],
+    "AWS": [
+     7,
+     1.3
+    ]
+   },
+   "web": {
+    "n": 706,
+    "Cloudflare": [
+     290,
+     41.1
+    ],
+    "Microsoft": [
+     124,
+     17.6
+    ],
+    "any_hyperscaler": [
+     179,
+     25.4
+    ],
+    "AWS": [
+     29,
+     4.1
+    ],
+    "Google": [
+     26,
+     3.7
+    ]
+   }
+  },
+  "US": {
+   "dns": {
+    "n": 13655,
+    "Cloudflare": [
+     5389,
+     39.5
+    ],
+    "AWS": [
+     1902,
+     13.9
+    ],
+    "any_hyperscaler": [
+     2951,
+     21.6
+    ],
+    "Google": [
+     299,
+     2.2
+    ],
+    "Microsoft": [
+     754,
+     5.5
+    ]
+   },
+   "mail": {
+    "n": 9969,
+    "Microsoft": [
+     5188,
+     52.0
+    ],
+    "any_hyperscaler": [
+     7507,
+     75.3
+    ],
+    "Google": [
+     1187,
+     11.9
+    ],
+    "AWS": [
+     1155,
+     11.6
+    ],
+    "Cloudflare": [
+     84,
+     0.8
+    ]
+   },
+   "web": {
+    "n": 11287,
+    "Microsoft": [
+     555,
+     4.9
+    ],
+    "any_hyperscaler": [
+     3201,
+     28.4
+    ],
+    "Cloudflare": [
+     2613,
+     23.2
+    ],
+    "AWS": [
+     2370,
+     21.0
+    ],
+    "Google": [
+     276,
+     2.4
+    ]
+   }
+  },
+  "FR": {
+   "dns": {
+    "n": 168,
+    "Cloudflare": [
+     2,
+     1.2
+    ]
+   },
+   "mail": {
+    "n": 119,
+    "Microsoft": [
+     7,
+     5.9
+    ],
+    "any_hyperscaler": [
+     7,
+     5.9
+    ],
+    "Cloudflare": [
+     2,
+     1.7
+    ]
+   },
+   "web": {
+    "n": 140,
+    "Cloudflare": [
+     6,
+     4.3
+    ],
+    "AWS": [
+     5,
+     3.6
+    ],
+    "any_hyperscaler": [
+     5,
+     3.6
+    ]
+   }
+  },
+  "AU": {
+   "dns": {
+    "n": 151,
+    "AWS": [
+     41,
+     27.2
+    ],
+    "any_hyperscaler": [
+     67,
+     44.4
+    ],
+    "Cloudflare": [
+     21,
+     13.9
+    ],
+    "Microsoft": [
+     26,
+     17.2
+    ]
+   },
+   "mail": {
+    "n": 123,
+    "Microsoft": [
+     45,
+     36.6
+    ],
+    "any_hyperscaler": [
+     56,
+     45.5
+    ],
+    "AWS": [
+     10,
+     8.1
+    ],
+    "Google": [
+     1,
+     0.8
+    ]
+   },
+   "web": {
+    "n": 137,
+    "AWS": [
+     73,
+     53.3
+    ],
+    "any_hyperscaler": [
+     81,
+     59.1
+    ],
+    "Microsoft": [
+     8,
+     5.8
+    ],
+    "Cloudflare": [
+     10,
+     7.3
+    ]
+   }
+  },
+  "NZ": {
+   "dns": {
+    "n": 488,
+    "AWS": [
+     44,
+     9.0
+    ],
+    "any_hyperscaler": [
+     70,
+     14.3
+    ],
+    "Cloudflare": [
+     92,
+     18.9
+    ],
+    "Microsoft": [
+     25,
+     5.1
+    ],
+    "Google": [
+     1,
+     0.2
+    ]
+   },
+   "mail": {
+    "n": 359,
+    "Microsoft": [
+     257,
+     71.6
+    ],
+    "any_hyperscaler": [
+     265,
+     73.8
+    ],
+    "AWS": [
+     8,
+     2.2
+    ],
+    "Cloudflare": [
+     1,
+     0.3
+    ]
+   },
+   "web": {
+    "n": 446,
+    "AWS": [
+     114,
+     25.6
+    ],
+    "any_hyperscaler": [
+     179,
+     40.1
+    ],
+    "Microsoft": [
+     59,
+     13.2
+    ],
+    "Google": [
+     6,
+     1.3
+    ],
+    "Cloudflare": [
+     57,
+     12.8
+    ]
+   }
+  },
+  "IN": {
+   "dns": {
+    "n": 465,
+    "AWS": [
+     30,
+     6.5
+    ],
+    "any_hyperscaler": [
+     35,
+     7.5
+    ],
+    "Cloudflare": [
+     7,
+     1.5
+    ],
+    "Microsoft": [
+     11,
+     2.4
+    ],
+    "Google": [
+     1,
+     0.2
+    ]
+   },
+   "mail": {
+    "n": 214,
+    "Google": [
+     19,
+     8.9
+    ],
+    "any_hyperscaler": [
+     32,
+     15.0
+    ],
+    "AWS": [
+     5,
+     2.3
+    ],
+    "Microsoft": [
+     9,
+     4.2
+    ]
+   },
+   "web": {
+    "n": 469,
+    "AWS": [
+     57,
+     12.2
+    ],
+    "any_hyperscaler": [
+     73,
+     15.6
+    ],
+    "Google": [
+     7,
+     1.5
+    ],
+    "Microsoft": [
+     9,
+     1.9
+    ],
+    "Cloudflare": [
+     8,
+     1.7
+    ]
+   }
+  },
+  "CN": {
+   "dns": {
+    "n": 1461,
+    "AWS": [
+     2,
+     0.1
+    ],
+    "any_hyperscaler": [
+     2,
+     0.1
+    ]
+   },
+   "mail": {
+    "n": 365,
+    "Microsoft": [
+     1,
+     0.3
+    ],
+    "any_hyperscaler": [
+     1,
+     0.3
+    ]
+   },
+   "web": {
+    "n": 1423
+   }
+  },
+  "BR": {
+   "dns": {
+    "n": 146,
+    "Cloudflare": [
+     18,
+     12.3
+    ],
+    "AWS": [
+     25,
+     17.1
+    ],
+    "any_hyperscaler": [
+     38,
+     26.0
+    ],
+    "Google": [
+     3,
+     2.1
+    ],
+    "Microsoft": [
+     10,
+     6.8
+    ]
+   },
+   "mail": {
+    "n": 114,
+    "Microsoft": [
+     49,
+     43.0
+    ],
+    "any_hyperscaler": [
+     67,
+     58.8
+    ],
+    "AWS": [
+     5,
+     4.4
+    ],
+    "Google": [
+     13,
+     11.4
+    ]
+   },
+   "web": {
+    "n": 134,
+    "Cloudflare": [
+     11,
+     8.2
+    ],
+    "Microsoft": [
+     7,
+     5.2
+    ],
+    "any_hyperscaler": [
+     19,
+     14.2
+    ],
+    "AWS": [
+     12,
+     9.0
+    ]
+   }
+  },
+  "ZA": {
+   "dns": {
+    "n": 426,
+    "AWS": [
+     27,
+     6.3
+    ],
+    "any_hyperscaler": [
+     47,
+     11.0
+    ],
+    "Cloudflare": [
+     18,
+     4.2
+    ],
+    "Microsoft": [
+     23,
+     5.4
+    ],
+    "Google": [
+     2,
+     0.5
+    ]
+   },
+   "mail": {
+    "n": 405,
+    "AWS": [
+     15,
+     3.7
+    ],
+    "any_hyperscaler": [
+     163,
+     40.2
+    ],
+    "Microsoft": [
+     147,
+     36.3
+    ],
+    "Cloudflare": [
+     1,
+     0.2
+    ],
+    "Google": [
+     2,
+     0.5
+    ]
+   },
+   "web": {
+    "n": 396,
+    "Cloudflare": [
+     8,
+     2.0
+    ],
+    "Microsoft": [
+     44,
+     11.1
+    ],
+    "any_hyperscaler": [
+     52,
+     13.1
+    ],
+    "AWS": [
+     8,
+     2.0
+    ]
+   }
+  },
+  "MZ": {
+   "dns": {
+    "n": 175,
+    "AWS": [
+     9,
+     5.1
+    ],
+    "any_hyperscaler": [
+     11,
+     6.3
+    ],
+    "Cloudflare": [
+     8,
+     4.6
+    ],
+    "Google": [
+     2,
+     1.1
+    ]
+   },
+   "mail": {
+    "n": 157,
+    "Microsoft": [
+     12,
+     7.6
+    ],
+    "any_hyperscaler": [
+     13,
+     8.3
+    ],
+    "Cloudflare": [
+     3,
+     1.9
+    ],
+    "AWS": [
+     1,
+     0.6
+    ]
+   },
+   "web": {
+    "n": 171,
+    "Cloudflare": [
+     5,
+     2.9
+    ],
+    "AWS": [
+     1,
+     0.6
+    ],
+    "any_hyperscaler": [
+     3,
+     1.8
+    ],
+    "Google": [
+     2,
+     1.2
+    ]
+   }
+  }
+ },
+ "top5_foreign_as_share": {
+  "dns": {
+   "foreign_or_mixed_domains": 23437,
+   "top5": [
+    [
+     13335,
+     "CLOUDFLARENET - Cloudflare, Inc., US",
+     9506,
+     40.6
+    ],
+    [
+     16509,
+     "AMAZON-02 - Amazon.com, Inc., US",
+     2645,
+     11.3
+    ],
+    [
+     44273,
+     "GODADDY-DNS - Host Europe GmbH, DE",
+     1872,
+     8.0
+    ],
+    [
+     21342,
+     "AKAMAI-ASN2 - Akamai International B.V., NL",
+     1503,
+     6.4
+    ],
+    [
+     8075,
+     "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+     1470,
+     6.3
+    ]
+   ]
+  },
+  "mail": {
+   "foreign_or_mixed_domains": 15310,
+   "top5": [
+    [
+     8075,
+     "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+     5568,
+     36.4
+    ],
+    [
+     15169,
+     "GOOGLE - Google LLC, US",
+     2307,
+     15.1
+    ],
+    [
+     24940,
+     "HETZNER-AS - Hetzner Online GmbH, DE",
+     641,
+     4.2
+    ],
+    [
+     16509,
+     "AMAZON-02 - Amazon.com, Inc., US",
+     509,
+     3.3
+    ],
+    [
+     4765,
+     "PACIFICINTERNET-AS-AP - Pacific Internet Pte Ltd, SG",
+     481,
+     3.1
+    ]
+   ]
+  },
+  "web": {
+   "foreign_or_mixed_domains": 19815,
+   "top5": [
+    [
+     13335,
+     "CLOUDFLARENET - Cloudflare, Inc., US",
+     5791,
+     29.2
+    ],
+    [
+     8075,
+     "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+     1674,
+     8.4
+    ],
+    [
+     16509,
+     "AMAZON-02 - Amazon.com, Inc., US",
+     1624,
+     8.2
+    ],
+    [
+     47583,
+     "AS-HOSTINGER - Hostinger Operations UAB, LT",
+     618,
+     3.1
+    ],
+    [
+     24940,
+     "HETZNER-AS - Hetzner Online GmbH, DE",
+     614,
+     3.1
+    ]
+   ]
+  }
+ },
+ "ranking": {
+  "dns": {
+   "countries_n_ge_50": 118,
+   "most_foreign": [
+    [
+     "HT",
+     75,
+     100.0
+    ],
+    [
+     "BB",
+     91,
+     100.0
+    ],
+    [
+     "BH",
+     97,
+     100.0
+    ],
+    [
+     "BZ",
+     55,
+     100.0
+    ],
+    [
+     "DM",
+     54,
+     100.0
+    ],
+    [
+     "GN",
+     182,
+     100.0
+    ],
+    [
+     "KN",
+     78,
+     100.0
+    ],
+    [
+     "LR",
+     57,
+     100.0
+    ],
+    [
+     "MG",
+     53,
+     100.0
+    ],
+    [
+     "SL",
+     107,
+     100.0
+    ],
+    [
+     "SO",
+     141,
+     100.0
+    ],
+    [
+     "SG",
+     407,
+     99.8
+    ],
+    [
+     "IQ",
+     250,
+     99.6
+    ],
+    [
+     "DO",
+     862,
+     99.4
+    ],
+    [
+     "GY",
+     156,
+     99.4
+    ]
+   ],
+   "most_domestic": [
+    [
+     "TM",
+     155,
+     0.0
+    ],
+    [
+     "RW",
+     224,
+     0.0
+    ],
+    [
+     "CZ",
+     307,
+     0.0
+    ],
+    [
+     "AZ",
+     250,
+     0.4
+    ],
+    [
+     "TN",
+     111,
+     0.9
+    ],
+    [
+     "SC",
+     90,
+     1.1
+    ],
+    [
+     "TZ",
+     842,
+     1.2
+    ],
+    [
+     "BN",
+     155,
+     1.9
+    ],
+    [
+     "AO",
+     183,
+     2.7
+    ],
+    [
+     "NA",
+     72,
+     2.8
+    ],
+    [
+     "GH",
+     339,
+     3.8
+    ],
+    [
+     "CN",
+     1461,
+     3.8
+    ],
+    [
+     "RS",
+     173,
+     4.6
+    ],
+    [
+     "ZM",
+     199,
+     5.0
+    ],
+    [
+     "BS",
+     161,
+     5.0
+    ]
+   ],
+   "over_50pct": 56
+  },
+  "mail": {
+   "countries_n_ge_50": 115,
+   "most_foreign": [
+    [
+     "LR",
+     56,
+     100.0
+    ],
+    [
+     "SL",
+     90,
+     100.0
+    ],
+    [
+     "GN",
+     180,
+     99.4
+    ],
+    [
+     "SO",
+     125,
+     99.2
+    ],
+    [
+     "GH",
+     311,
+     99.0
+    ],
+    [
+     "GY",
+     143,
+     97.9
+    ],
+    [
+     "MV",
+     429,
+     97.2
+    ],
+    [
+     "ZM",
+     188,
+     96.8
+    ],
+    [
+     "CO",
+     992,
+     96.0
+    ],
+    [
+     "PH",
+     520,
+     95.8
+    ],
+    [
+     "HT",
+     55,
+     94.5
+    ],
+    [
+     "SV",
+     180,
+     94.4
+    ],
+    [
+     "BB",
+     55,
+     92.7
+    ],
+    [
+     "GT",
+     265,
+     92.5
+    ],
+    [
+     "AL",
+     167,
+     92.2
+    ]
+   ],
+   "most_domestic": [
+    [
+     "TM",
+     95,
+     0.0
+    ],
+    [
+     "DZ",
+     56,
+     0.0
+    ],
+    [
+     "BF",
+     67,
+     0.0
+    ],
+    [
+     "CU",
+     51,
+     0.0
+    ],
+    [
+     "AZ",
+     234,
+     0.9
+    ],
+    [
+     "RW",
+     169,
+     1.2
+    ],
+    [
+     "BY",
+     140,
+     1.4
+    ],
+    [
+     "NA",
+     61,
+     1.6
+    ],
+    [
+     "TZ",
+     824,
+     1.6
+    ],
+    [
+     "US",
+     9969,
+     2.0
+    ],
+    [
+     "MW",
+     62,
+     3.2
+    ],
+    [
+     "IR",
+     51,
+     3.9
+    ],
+    [
+     "MO",
+     100,
+     4.0
+    ],
+    [
+     "YE",
+     71,
+     4.2
+    ],
+    [
+     "TN",
+     108,
+     5.6
+    ]
+   ],
+   "over_50pct": 52
+  },
+  "web": {
+   "countries_n_ge_50": 125,
+   "most_foreign": [
+    [
+     "KN",
+     74,
+     100.0
+    ],
+    [
+     "LR",
+     57,
+     100.0
+    ],
+    [
+     "SG",
+     335,
+     99.4
+    ],
+    [
+     "SO",
+     138,
+     98.6
+    ],
+    [
+     "SL",
+     105,
+     98.1
+    ],
+    [
+     "GD",
+     69,
+     97.1
+    ],
+    [
+     "DO",
+     818,
+     96.6
+    ],
+    [
+     "GT",
+     296,
+     95.9
+    ],
+    [
+     "SV",
+     203,
+     95.1
+    ],
+    [
+     "HT",
+     76,
+     94.7
+    ],
+    [
+     "GY",
+     152,
+     94.7
+    ],
+    [
+     "PH",
+     706,
+     92.1
+    ],
+    [
+     "GN",
+     82,
+     91.5
+    ],
+    [
+     "NZ",
+     446,
+     88.6
+    ],
+    [
+     "HK",
+     515,
+     85.4
+    ]
+   ],
+   "most_domestic": [
+    [
+     "BY",
+     180,
+     0.0
+    ],
+    [
+     "AZ",
+     251,
+     0.0
+    ],
+    [
+     "CU",
+     54,
+     0.0
+    ],
+    [
+     "RW",
+     217,
+     0.5
+    ],
+    [
+     "TM",
+     154,
+     0.6
+    ],
+    [
+     "BF",
+     143,
+     1.4
+    ],
+    [
+     "IR",
+     61,
+     1.6
+    ],
+    [
+     "CN",
+     1423,
+     1.6
+    ],
+    [
+     "DZ",
+     55,
+     1.8
+    ],
+    [
+     "ME",
+     146,
+     2.1
+    ],
+    [
+     "NA",
+     93,
+     2.2
+    ],
+    [
+     "VC",
+     132,
+     2.3
+    ],
+    [
+     "TZ",
+     723,
+     2.6
+    ],
+    [
+     "TN",
+     109,
+     2.8
+    ],
+    [
+     "KR",
+     995,
+     3.5
+    ]
+   ],
+   "over_50pct": 50
+  }
+ }
+}

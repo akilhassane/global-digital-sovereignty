@@ -1,0 +1,6 @@
+customs.gov.lc
+education.gov.lc
+finance.gov.lc
+nemo.gov.lc
+stats.gov.lc
+stlucia.gov.lc
