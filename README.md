@@ -4,6 +4,8 @@ Data and code for the preprint **"Whose Computers Run Your Government? A Global 
 
 For every government domain we could find, the census records which networks answer its DNS, receive its mail and serve its website, and in which country each network is registered. A domain is *domestic*, *foreign* or *mixed* for each service.
 
+Also on Hugging Face: [datasets/akilhassane/government-domain-hosting](https://huggingface.co/datasets/akilhassane/government-domain-hosting).
+
 ## What is here
 
 | Path | Contents |
